@@ -1,0 +1,701 @@
+road_type,weather,cause,light_condition,vehicle_type,severity,risk_label
+Urban Road,Fine,Over-speeding,Day,Truck,Major,Low Risk
+Highway,Fine,Over-speeding,Day,Bike,Minor,High Risk
+Urban Road,Rainy,Over-speeding,Day,Truck,Fatal,High Risk
+Urban Road,Fine,Over-speeding,Night,Car,Minor,High Risk
+Rural Road,Rainy,Poor Road Condition,Night,Bike,Minor,Low Risk
+Junction,Cloudy,Distracted Driving,Night,Bike,Minor,Low Risk
+Highway,Fine,Over-speeding,Day,Car,Major,High Risk
+Junction,Fine,Over-speeding,Day,Bus,Minor,Low Risk
+Highway,Foggy,Over-speeding,Day,Bus,Major,High Risk
+Urban Road,Cloudy,Poor Road Condition,Day,Car,Minor,Low Risk
+Highway,Cloudy,Signal Violation,Day,Bike,Major,Low Risk
+Junction,Fine,Over-speeding,Day,Car,Major,Low Risk
+Junction,Fine,Signal Violation,Day,Car,Minor,High Risk
+Urban Road,Foggy,Distracted Driving,Day,Car,Minor,Low Risk
+Rural Road,Cloudy,Over-speeding,Night,Bike,Minor,High Risk
+Urban Road,Fine,Distracted Driving,Day,Bus,Minor,Low Risk
+Junction,Fine,Signal Violation,Night,Car,Minor,Low Risk
+Highway,Foggy,Distracted Driving,Night,Bike,Major,High Risk
+Highway,Cloudy,Signal Violation,Night,Car,Fatal,High Risk
+Rural Road,Fine,Distracted Driving,Day,Truck,Minor,Low Risk
+Junction,Rainy,Over-speeding,Night,Car,Major,High Risk
+Urban Road,Fine,Drunk Driving,Night,Bike,Major,High Risk
+Highway,Fine,Drunk Driving,Day,Car,Minor,High Risk
+Urban Road,Fine,Signal Violation,Night,Car,Minor,Low Risk
+Highway,Fine,Signal Violation,Day,Car,Major,Low Risk
+Highway,Fine,Distracted Driving,Day,Car,Minor,Low Risk
+Rural Road,Fine,Distracted Driving,Day,Truck,Minor,High Risk
+Junction,Fine,Over-speeding,Day,Bus,Fatal,High Risk
+Junction,Fine,Signal Violation,Night,Bus,Major,Low Risk
+Highway,Fine,Over-speeding,Day,Car,Fatal,High Risk
+Highway,Foggy,Distracted Driving,Day,Bus,Minor,Low Risk
+Urban Road,Fine,Drunk Driving,Night,Bike,Minor,Low Risk
+Highway,Rainy,Distracted Driving,Night,Car,Minor,Low Risk
+Highway,Rainy,Poor Road Condition,Day,Car,Minor,Low Risk
+Urban Road,Rainy,Distracted Driving,Day,Bike,Minor,Low Risk
+Urban Road,Fine,Drunk Driving,Day,Car,Minor,Low Risk
+Highway,Fine,Signal Violation,Night,Car,Minor,High Risk
+Rural Road,Cloudy,Signal Violation,Day,Car,Minor,Low Risk
+Urban Road,Cloudy,Poor Road Condition,Day,Truck,Minor,Low Risk
+Rural Road,Fine,Over-speeding,Day,Bike,Major,High Risk
+Urban Road,Fine,Distracted Driving,Day,Bike,Major,Low Risk
+Highway,Fine,Over-speeding,Day,Truck,Minor,High Risk
+Urban Road,Rainy,Distracted Driving,Day,Car,Major,Low Risk
+Junction,Cloudy,Distracted Driving,Day,Car,Fatal,High Risk
+Urban Road,Cloudy,Signal Violation,Day,Car,Major,Low Risk
+Rural Road,Fine,Distracted Driving,Day,Bus,Major,Low Risk
+Urban Road,Cloudy,Over-speeding,Night,Car,Major,Low Risk
+Rural Road,Cloudy,Over-speeding,Night,Car,Major,Low Risk
+Highway,Cloudy,Distracted Driving,Day,Truck,Minor,High Risk
+Highway,Fine,Signal Violation,Night,Car,Minor,Low Risk
+Rural Road,Rainy,Signal Violation,Day,Bus,Fatal,High Risk
+Highway,Fine,Distracted Driving,Night,Car,Minor,Low Risk
+Junction,Rainy,Over-speeding,Night,Car,Minor,Low Risk
+Urban Road,Foggy,Poor Road Condition,Day,Car,Minor,Low Risk
+Highway,Cloudy,Poor Road Condition,Day,Car,Minor,Low Risk
+Highway,Fine,Distracted Driving,Night,Bike,Minor,Low Risk
+Highway,Rainy,Over-speeding,Day,Car,Major,High Risk
+Junction,Fine,Over-speeding,Day,Bus,Minor,Low Risk
+Highway,Rainy,Distracted Driving,Day,Truck,Minor,Low Risk
+Highway,Fine,Over-speeding,Day,Car,Minor,Low Risk
+Junction,Rainy,Over-speeding,Day,Bike,Major,High Risk
+Highway,Foggy,Poor Road Condition,Day,Car,Fatal,High Risk
+Junction,Fine,Over-speeding,Night,Car,Minor,Low Risk
+Rural Road,Rainy,Signal Violation,Night,Bike,Minor,Low Risk
+Urban Road,Rainy,Signal Violation,Night,Car,Minor,High Risk
+Urban Road,Foggy,Distracted Driving,Day,Car,Major,High Risk
+Highway,Fine,Distracted Driving,Day,Car,Minor,Low Risk
+Highway,Fine,Distracted Driving,Day,Car,Major,Low Risk
+Urban Road,Rainy,Signal Violation,Night,Car,Major,High Risk
+Urban Road,Cloudy,Signal Violation,Day,Truck,Minor,Low Risk
+Highway,Fine,Distracted Driving,Day,Car,Minor,Low Risk
+Highway,Fine,Over-speeding,Day,Car,Major,High Risk
+Highway,Rainy,Over-speeding,Day,Car,Minor,High Risk
+Junction,Foggy,Drunk Driving,Night,Truck,Minor,High Risk
+Highway,Rainy,Signal Violation,Day,Bike,Minor,Low Risk
+Urban Road,Cloudy,Over-speeding,Day,Car,Major,High Risk
+Urban Road,Fine,Poor Road Condition,Night,Car,Minor,Low Risk
+Highway,Cloudy,Signal Violation,Day,Car,Major,High Risk
+Rural Road,Fine,Poor Road Condition,Day,Bike,Minor,Low Risk
+Urban Road,Cloudy,Distracted Driving,Day,Bus,Minor,Low Risk
+Junction,Fine,Distracted Driving,Day,Truck,Minor,Low Risk
+Rural Road,Rainy,Signal Violation,Night,Car,Major,Low Risk
+Highway,Cloudy,Distracted Driving,Day,Car,Minor,Low Risk
+Rural Road,Cloudy,Over-speeding,Night,Car,Major,High Risk
+Junction,Fine,Signal Violation,Day,Car,Minor,Low Risk
+Rural Road,Rainy,Over-speeding,Day,Bus,Major,High Risk
+Junction,Foggy,Poor Road Condition,Day,Bike,Minor,Low Risk
+Highway,Rainy,Drunk Driving,Day,Car,Major,High Risk
+Urban Road,Fine,Poor Road Condition,Day,Car,Minor,Low Risk
+Highway,Rainy,Poor Road Condition,Day,Car,Major,High Risk
+Rural Road,Rainy,Drunk Driving,Day,Car,Minor,High Risk
+Highway,Rainy,Over-speeding,Night,Bike,Minor,High Risk
+Rural Road,Fine,Signal Violation,Day,Car,Minor,Low Risk
+Highway,Cloudy,Distracted Driving,Night,Car,Major,High Risk
+Highway,Fine,Distracted Driving,Day,Bus,Fatal,High Risk
+Urban Road,Foggy,Over-speeding,Day,Car,Fatal,High Risk
+Rural Road,Fine,Distracted Driving,Day,Truck,Minor,Low Risk
+Highway,Rainy,Over-speeding,Day,Car,Major,High Risk
+Urban Road,Fine,Over-speeding,Night,Bike,Major,High Risk
+Rural Road,Foggy,Distracted Driving,Day,Bus,Minor,Low Risk
+Urban Road,Cloudy,Signal Violation,Day,Car,Minor,Low Risk
+Urban Road,Fine,Over-speeding,Day,Bike,Minor,Low Risk
+Junction,Fine,Over-speeding,Day,Car,Minor,High Risk
+Rural Road,Cloudy,Distracted Driving,Night,Bus,Minor,Low Risk
+Highway,Foggy,Distracted Driving,Day,Bus,Major,High Risk
+Urban Road,Fine,Over-speeding,Day,Car,Major,Low Risk
+Junction,Rainy,Drunk Driving,Night,Truck,Major,High Risk
+Highway,Fine,Signal Violation,Day,Bike,Minor,Low Risk
+Junction,Fine,Over-speeding,Day,Truck,Minor,Low Risk
+Highway,Rainy,Signal Violation,Day,Bike,Fatal,High Risk
+Urban Road,Fine,Over-speeding,Day,Bike,Fatal,High Risk
+Rural Road,Fine,Over-speeding,Night,Bike,Minor,Low Risk
+Highway,Cloudy,Signal Violation,Day,Bike,Fatal,High Risk
+Junction,Cloudy,Signal Violation,Day,Truck,Major,Low Risk
+Junction,Cloudy,Drunk Driving,Day,Bike,Minor,Low Risk
+Highway,Rainy,Drunk Driving,Day,Bike,Major,High Risk
+Highway,Rainy,Distracted Driving,Day,Truck,Major,High Risk
+Urban Road,Cloudy,Drunk Driving,Day,Truck,Minor,Low Risk
+Highway,Rainy,Distracted Driving,Night,Truck,Major,High Risk
+Junction,Foggy,Distracted Driving,Day,Car,Fatal,High Risk
+Junction,Rainy,Poor Road Condition,Night,Truck,Minor,Low Risk
+Highway,Rainy,Poor Road Condition,Night,Car,Major,High Risk
+Rural Road,Cloudy,Poor Road Condition,Day,Car,Major,Low Risk
+Junction,Rainy,Signal Violation,Day,Truck,Major,High Risk
+Highway,Rainy,Distracted Driving,Night,Car,Fatal,High Risk
+Urban Road,Fine,Signal Violation,Day,Car,Minor,Low Risk
+Highway,Cloudy,Signal Violation,Day,Car,Minor,Low Risk
+Urban Road,Rainy,Distracted Driving,Day,Truck,Major,High Risk
+Junction,Fine,Distracted Driving,Day,Bus,Fatal,High Risk
+Urban Road,Fine,Distracted Driving,Day,Truck,Major,High Risk
+Junction,Cloudy,Drunk Driving,Night,Bike,Major,High Risk
+Urban Road,Rainy,Poor Road Condition,Day,Truck,Major,Low Risk
+Urban Road,Fine,Distracted Driving,Day,Truck,Major,High Risk
+Urban Road,Fine,Over-speeding,Day,Bus,Major,Low Risk
+Urban Road,Fine,Signal Violation,Day,Truck,Minor,Low Risk
+Highway,Cloudy,Over-speeding,Night,Truck,Fatal,High Risk
+Rural Road,Cloudy,Drunk Driving,Night,Car,Minor,Low Risk
+Urban Road,Rainy,Distracted Driving,Night,Bus,Minor,High Risk
+Highway,Cloudy,Distracted Driving,Night,Car,Fatal,High Risk
+Rural Road,Fine,Distracted Driving,Day,Bus,Minor,Low Risk
+Highway,Cloudy,Over-speeding,Day,Bike,Major,Low Risk
+Junction,Foggy,Over-speeding,Day,Car,Major,High Risk
+Rural Road,Fine,Drunk Driving,Day,Bus,Minor,Low Risk
+Urban Road,Rainy,Signal Violation,Day,Car,Minor,High Risk
+Rural Road,Fine,Poor Road Condition,Day,Bike,Fatal,High Risk
+Highway,Fine,Distracted Driving,Day,Truck,Minor,High Risk
+Rural Road,Fine,Over-speeding,Night,Car,Minor,Low Risk
+Highway,Fine,Over-speeding,Day,Car,Fatal,High Risk
+Highway,Fine,Over-speeding,Day,Truck,Major,High Risk
+Junction,Foggy,Distracted Driving,Day,Bike,Minor,Low Risk
+Urban Road,Cloudy,Distracted Driving,Day,Bus,Major,High Risk
+Junction,Rainy,Distracted Driving,Night,Car,Major,High Risk
+Highway,Fine,Distracted Driving,Day,Car,Minor,Low Risk
+Junction,Rainy,Over-speeding,Night,Truck,Fatal,High Risk
+Urban Road,Fine,Distracted Driving,Day,Car,Minor,Low Risk
+Highway,Fine,Poor Road Condition,Day,Car,Minor,Low Risk
+Urban Road,Fine,Over-speeding,Night,Truck,Major,High Risk
+Urban Road,Fine,Over-speeding,Day,Bike,Major,Low Risk
+Urban Road,Cloudy,Distracted Driving,Day,Bike,Major,High Risk
+Highway,Fine,Signal Violation,Day,Truck,Major,Low Risk
+Rural Road,Cloudy,Poor Road Condition,Day,Bike,Fatal,High Risk
+Urban Road,Fine,Over-speeding,Night,Car,Minor,High Risk
+Rural Road,Rainy,Distracted Driving,Day,Bike,Major,High Risk
+Highway,Fine,Drunk Driving,Day,Truck,Minor,Low Risk
+Highway,Fine,Over-speeding,Day,Bike,Major,High Risk
+Junction,Fine,Over-speeding,Night,Car,Major,High Risk
+Urban Road,Fine,Poor Road Condition,Day,Car,Minor,Low Risk
+Highway,Fine,Over-speeding,Day,Car,Major,High Risk
+Highway,Fine,Poor Road Condition,Day,Truck,Minor,Low Risk
+Rural Road,Fine,Over-speeding,Night,Truck,Minor,Low Risk
+Urban Road,Fine,Over-speeding,Day,Car,Minor,Low Risk
+Urban Road,Cloudy,Over-speeding,Night,Car,Minor,Low Risk
+Junction,Fine,Drunk Driving,Day,Car,Minor,Low Risk
+Junction,Cloudy,Drunk Driving,Night,Truck,Minor,Low Risk
+Highway,Fine,Distracted Driving,Night,Bike,Fatal,High Risk
+Junction,Foggy,Poor Road Condition,Day,Bus,Minor,Low Risk
+Urban Road,Cloudy,Distracted Driving,Day,Car,Minor,Low Risk
+Highway,Fine,Distracted Driving,Day,Car,Fatal,High Risk
+Highway,Cloudy,Signal Violation,Day,Bike,Minor,Low Risk
+Urban Road,Cloudy,Distracted Driving,Night,Bike,Major,High Risk
+Highway,Fine,Over-speeding,Night,Car,Major,High Risk
+Highway,Fine,Distracted Driving,Day,Bike,Major,High Risk
+Highway,Fine,Drunk Driving,Day,Truck,Minor,Low Risk
+Highway,Rainy,Drunk Driving,Night,Bike,Fatal,High Risk
+Junction,Rainy,Over-speeding,Day,Bus,Minor,Low Risk
+Urban Road,Cloudy,Drunk Driving,Day,Truck,Minor,Low Risk
+Urban Road,Foggy,Poor Road Condition,Day,Bike,Minor,Low Risk
+Junction,Fine,Over-speeding,Night,Bike,Minor,High Risk
+Highway,Cloudy,Over-speeding,Night,Truck,Minor,Low Risk
+Junction,Foggy,Over-speeding,Day,Car,Major,Low Risk
+Urban Road,Fine,Distracted Driving,Day,Bike,Major,High Risk
+Highway,Foggy,Distracted Driving,Day,Car,Minor,Low Risk
+Urban Road,Fine,Signal Violation,Night,Car,Minor,Low Risk
+Junction,Cloudy,Poor Road Condition,Night,Car,Major,High Risk
+Rural Road,Rainy,Over-speeding,Night,Truck,Fatal,High Risk
+Highway,Cloudy,Over-speeding,Day,Bus,Major,High Risk
+Junction,Fine,Over-speeding,Day,Car,Minor,Low Risk
+Highway,Cloudy,Signal Violation,Day,Truck,Major,High Risk
+Urban Road,Rainy,Over-speeding,Night,Car,Minor,High Risk
+Highway,Cloudy,Distracted Driving,Night,Bike,Major,High Risk
+Highway,Fine,Distracted Driving,Night,Car,Fatal,High Risk
+Urban Road,Fine,Distracted Driving,Day,Car,Minor,Low Risk
+Highway,Fine,Poor Road Condition,Day,Bus,Major,High Risk
+Junction,Cloudy,Distracted Driving,Day,Car,Fatal,Low Risk
+Highway,Fine,Poor Road Condition,Day,Truck,Major,Low Risk
+Urban Road,Fine,Over-speeding,Day,Truck,Fatal,High Risk
+Junction,Rainy,Distracted Driving,Night,Car,Minor,Low Risk
+Highway,Fine,Over-speeding,Day,Bus,Fatal,High Risk
+Junction,Fine,Poor Road Condition,Day,Car,Major,Low Risk
+Junction,Fine,Drunk Driving,Night,Truck,Minor,Low Risk
+Rural Road,Fine,Distracted Driving,Night,Bike,Minor,Low Risk
+Highway,Rainy,Signal Violation,Day,Car,Major,High Risk
+Highway,Rainy,Distracted Driving,Day,Car,Fatal,High Risk
+Junction,Cloudy,Over-speeding,Night,Bus,Major,High Risk
+Junction,Cloudy,Poor Road Condition,Night,Car,Major,Low Risk
+Highway,Fine,Poor Road Condition,Day,Car,Minor,Low Risk
+Urban Road,Cloudy,Drunk Driving,Night,Bike,Minor,Low Risk
+Urban Road,Fine,Over-speeding,Night,Bike,Major,High Risk
+Highway,Fine,Distracted Driving,Night,Car,Minor,Low Risk
+Highway,Cloudy,Distracted Driving,Night,Car,Major,High Risk
+Rural Road,Fine,Drunk Driving,Day,Bike,Major,Low Risk
+Urban Road,Cloudy,Distracted Driving,Night,Bike,Minor,High Risk
+Highway,Foggy,Over-speeding,Day,Car,Minor,Low Risk
+Urban Road,Fine,Drunk Driving,Night,Bike,Minor,Low Risk
+Urban Road,Fine,Signal Violation,Day,Car,Minor,Low Risk
+Rural Road,Foggy,Distracted Driving,Day,Bus,Major,Low Risk
+Highway,Fine,Over-speeding,Day,Car,Minor,Low Risk
+Rural Road,Cloudy,Signal Violation,Day,Bike,Minor,Low Risk
+Highway,Rainy,Distracted Driving,Day,Bus,Major,High Risk
+Urban Road,Rainy,Signal Violation,Day,Truck,Minor,High Risk
+Urban Road,Rainy,Poor Road Condition,Night,Car,Minor,Low Risk
+Urban Road,Fine,Signal Violation,Day,Truck,Minor,Low Risk
+Highway,Fine,Distracted Driving,Day,Car,Minor,Low Risk
+Urban Road,Foggy,Signal Violation,Night,Car,Major,High Risk
+Highway,Fine,Over-speeding,Day,Car,Major,High Risk
+Urban Road,Fine,Signal Violation,Day,Car,Minor,Low Risk
+Urban Road,Fine,Distracted Driving,Day,Car,Fatal,High Risk
+Junction,Cloudy,Over-speeding,Day,Car,Major,Low Risk
+Urban Road,Fine,Distracted Driving,Night,Car,Minor,Low Risk
+Urban Road,Fine,Distracted Driving,Day,Car,Minor,Low Risk
+Junction,Foggy,Over-speeding,Night,Bike,Fatal,High Risk
+Junction,Foggy,Drunk Driving,Night,Truck,Major,High Risk
+Junction,Fine,Over-speeding,Day,Car,Major,High Risk
+Junction,Fine,Distracted Driving,Day,Bus,Minor,Low Risk
+Junction,Cloudy,Distracted Driving,Night,Car,Minor,Low Risk
+Urban Road,Cloudy,Distracted Driving,Night,Truck,Minor,Low Risk
+Junction,Cloudy,Poor Road Condition,Night,Bike,Minor,Low Risk
+Highway,Rainy,Distracted Driving,Night,Car,Minor,High Risk
+Rural Road,Fine,Over-speeding,Day,Car,Minor,Low Risk
+Urban Road,Cloudy,Signal Violation,Night,Car,Minor,High Risk
+Junction,Rainy,Distracted Driving,Day,Car,Minor,Low Risk
+Junction,Foggy,Poor Road Condition,Day,Bike,Minor,Low Risk
+Highway,Rainy,Over-speeding,Night,Car,Minor,High Risk
+Urban Road,Fine,Drunk Driving,Night,Truck,Minor,High Risk
+Urban Road,Fine,Signal Violation,Night,Bus,Minor,Low Risk
+Highway,Rainy,Drunk Driving,Day,Car,Minor,High Risk
+Junction,Cloudy,Poor Road Condition,Day,Bike,Minor,Low Risk
+Urban Road,Rainy,Distracted Driving,Day,Car,Minor,Low Risk
+Urban Road,Fine,Distracted Driving,Night,Car,Major,Low Risk
+Junction,Fine,Signal Violation,Day,Bike,Minor,Low Risk
+Urban Road,Rainy,Poor Road Condition,Night,Bus,Fatal,High Risk
+Highway,Cloudy,Signal Violation,Day,Bike,Major,Low Risk
+Rural Road,Cloudy,Over-speeding,Day,Car,Minor,Low Risk
+Rural Road,Rainy,Distracted Driving,Night,Truck,Minor,High Risk
+Highway,Fine,Distracted Driving,Day,Car,Major,Low Risk
+Urban Road,Foggy,Over-speeding,Night,Truck,Minor,Low Risk
+Highway,Rainy,Over-speeding,Day,Car,Minor,High Risk
+Highway,Foggy,Signal Violation,Day,Truck,Major,High Risk
+Urban Road,Fine,Over-speeding,Day,Car,Major,Low Risk
+Urban Road,Fine,Over-speeding,Night,Car,Minor,Low Risk
+Highway,Fine,Poor Road Condition,Day,Car,Minor,Low Risk
+Junction,Rainy,Over-speeding,Day,Truck,Minor,Low Risk
+Junction,Rainy,Over-speeding,Day,Car,Major,High Risk
+Urban Road,Fine,Drunk Driving,Day,Car,Major,High Risk
+Highway,Rainy,Poor Road Condition,Day,Bike,Minor,High Risk
+Junction,Cloudy,Poor Road Condition,Day,Truck,Minor,Low Risk
+Highway,Fine,Over-speeding,Night,Bus,Fatal,High Risk
+Highway,Fine,Poor Road Condition,Night,Bus,Minor,Low Risk
+Rural Road,Fine,Signal Violation,Night,Car,Minor,Low Risk
+Junction,Rainy,Drunk Driving,Day,Bike,Major,High Risk
+Highway,Fine,Over-speeding,Day,Bike,Major,High Risk
+Urban Road,Fine,Drunk Driving,Day,Bus,Minor,Low Risk
+Urban Road,Fine,Poor Road Condition,Night,Car,Minor,High Risk
+Highway,Rainy,Poor Road Condition,Day,Truck,Minor,High Risk
+Highway,Cloudy,Over-speeding,Day,Car,Minor,Low Risk
+Highway,Rainy,Poor Road Condition,Day,Car,Major,High Risk
+Highway,Fine,Over-speeding,Night,Truck,Minor,Low Risk
+Junction,Fine,Signal Violation,Night,Bike,Minor,Low Risk
+Junction,Fine,Drunk Driving,Night,Car,Minor,Low Risk
+Urban Road,Cloudy,Signal Violation,Day,Bus,Minor,Low Risk
+Highway,Fine,Poor Road Condition,Night,Truck,Major,High Risk
+Highway,Fine,Poor Road Condition,Day,Truck,Fatal,High Risk
+Urban Road,Rainy,Distracted Driving,Night,Car,Minor,Low Risk
+Rural Road,Cloudy,Over-speeding,Night,Car,Major,High Risk
+Highway,Cloudy,Distracted Driving,Night,Car,Major,High Risk
+Highway,Rainy,Distracted Driving,Day,Bus,Fatal,High Risk
+Rural Road,Fine,Distracted Driving,Day,Car,Minor,High Risk
+Rural Road,Rainy,Distracted Driving,Day,Car,Major,Low Risk
+Junction,Rainy,Poor Road Condition,Day,Truck,Minor,Low Risk
+Junction,Fine,Poor Road Condition,Day,Truck,Major,Low Risk
+Junction,Rainy,Over-speeding,Day,Truck,Minor,Low Risk
+Urban Road,Fine,Signal Violation,Day,Bike,Major,High Risk
+Junction,Rainy,Poor Road Condition,Day,Bike,Minor,High Risk
+Junction,Fine,Distracted Driving,Day,Bus,Fatal,High Risk
+Urban Road,Cloudy,Signal Violation,Day,Car,Minor,Low Risk
+Junction,Cloudy,Over-speeding,Day,Car,Major,High Risk
+Rural Road,Fine,Poor Road Condition,Night,Bike,Minor,Low Risk
+Highway,Fine,Distracted Driving,Day,Car,Major,High Risk
+Junction,Foggy,Distracted Driving,Night,Car,Minor,High Risk
+Highway,Cloudy,Signal Violation,Day,Car,Fatal,High Risk
+Rural Road,Rainy,Over-speeding,Night,Car,Minor,Low Risk
+Urban Road,Rainy,Drunk Driving,Day,Car,Fatal,High Risk
+Junction,Cloudy,Drunk Driving,Night,Car,Minor,Low Risk
+Junction,Cloudy,Over-speeding,Day,Truck,Fatal,High Risk
+Rural Road,Fine,Poor Road Condition,Day,Car,Minor,Low Risk
+Junction,Cloudy,Distracted Driving,Day,Bike,Major,High Risk
+Urban Road,Rainy,Over-speeding,Day,Bike,Minor,Low Risk
+Highway,Fine,Over-speeding,Day,Car,Minor,High Risk
+Highway,Fine,Distracted Driving,Day,Car,Minor,High Risk
+Urban Road,Fine,Drunk Driving,Day,Car,Fatal,High Risk
+Rural Road,Cloudy,Distracted Driving,Day,Car,Major,High Risk
+Junction,Fine,Distracted Driving,Day,Bike,Minor,High Risk
+Highway,Rainy,Distracted Driving,Day,Car,Fatal,High Risk
+Junction,Rainy,Poor Road Condition,Day,Car,Major,Low Risk
+Rural Road,Fine,Drunk Driving,Night,Car,Fatal,High Risk
+Rural Road,Fine,Poor Road Condition,Day,Bike,Minor,Low Risk
+Urban Road,Fine,Over-speeding,Day,Bike,Minor,Low Risk
+Junction,Cloudy,Distracted Driving,Night,Car,Major,High Risk
+Urban Road,Foggy,Distracted Driving,Day,Bike,Major,High Risk
+Urban Road,Foggy,Over-speeding,Night,Car,Major,High Risk
+Rural Road,Rainy,Distracted Driving,Night,Car,Minor,Low Risk
+Urban Road,Fine,Poor Road Condition,Day,Car,Minor,Low Risk
+Rural Road,Rainy,Drunk Driving,Night,Bus,Minor,High Risk
+Highway,Rainy,Distracted Driving,Day,Bike,Major,High Risk
+Urban Road,Rainy,Distracted Driving,Day,Car,Major,High Risk
+Rural Road,Fine,Signal Violation,Day,Car,Minor,Low Risk
+Junction,Fine,Distracted Driving,Day,Car,Fatal,High Risk
+Highway,Cloudy,Poor Road Condition,Day,Car,Minor,Low Risk
+Highway,Fine,Distracted Driving,Night,Car,Minor,High Risk
+Urban Road,Fine,Over-speeding,Day,Car,Minor,Low Risk
+Urban Road,Fine,Poor Road Condition,Night,Car,Fatal,High Risk
+Highway,Fine,Distracted Driving,Day,Truck,Minor,Low Risk
+Urban Road,Rainy,Distracted Driving,Day,Truck,Major,Low Risk
+Urban Road,Fine,Distracted Driving,Day,Car,Major,High Risk
+Highway,Rainy,Distracted Driving,Day,Car,Minor,High Risk
+Urban Road,Rainy,Poor Road Condition,Night,Bike,Minor,High Risk
+Highway,Fine,Over-speeding,Day,Car,Fatal,High Risk
+Rural Road,Rainy,Distracted Driving,Day,Car,Minor,Low Risk
+Highway,Fine,Poor Road Condition,Day,Car,Minor,Low Risk
+Junction,Foggy,Poor Road Condition,Day,Car,Fatal,High Risk
+Urban Road,Fine,Signal Violation,Day,Bike,Fatal,Low Risk
+Highway,Cloudy,Poor Road Condition,Day,Bus,Minor,Low Risk
+Urban Road,Fine,Signal Violation,Night,Car,Minor,Low Risk
+Junction,Rainy,Distracted Driving,Day,Car,Minor,High Risk
+Highway,Fine,Drunk Driving,Day,Car,Minor,Low Risk
+Highway,Cloudy,Signal Violation,Day,Car,Major,Low Risk
+Rural Road,Cloudy,Signal Violation,Day,Truck,Minor,Low Risk
+Urban Road,Foggy,Poor Road Condition,Day,Bike,Major,High Risk
+Junction,Rainy,Signal Violation,Day,Bike,Fatal,High Risk
+Junction,Cloudy,Drunk Driving,Day,Truck,Minor,Low Risk
+Junction,Rainy,Drunk Driving,Day,Bike,Major,High Risk
+Highway,Fine,Signal Violation,Day,Bike,Minor,Low Risk
+Junction,Rainy,Over-speeding,Day,Truck,Minor,High Risk
+Rural Road,Fine,Over-speeding,Night,Car,Minor,Low Risk
+Urban Road,Fine,Signal Violation,Day,Bike,Minor,Low Risk
+Rural Road,Fine,Drunk Driving,Day,Bike,Major,High Risk
+Urban Road,Fine,Distracted Driving,Day,Car,Minor,Low Risk
+Urban Road,Cloudy,Signal Violation,Day,Car,Major,High Risk
+Urban Road,Fine,Drunk Driving,Night,Car,Minor,Low Risk
+Highway,Cloudy,Over-speeding,Day,Car,Minor,Low Risk
+Urban Road,Rainy,Over-speeding,Day,Bike,Minor,Low Risk
+Highway,Foggy,Distracted Driving,Day,Bus,Minor,High Risk
+Highway,Fine,Distracted Driving,Day,Bike,Minor,Low Risk
+Rural Road,Rainy,Drunk Driving,Day,Bike,Minor,Low Risk
+Highway,Cloudy,Signal Violation,Day,Car,Minor,Low Risk
+Junction,Cloudy,Signal Violation,Night,Car,Minor,Low Risk
+Junction,Rainy,Poor Road Condition,Night,Truck,Minor,High Risk
+Highway,Fine,Over-speeding,Night,Bike,Major,High Risk
+Junction,Rainy,Over-speeding,Day,Bike,Major,High Risk
+Junction,Fine,Poor Road Condition,Day,Car,Major,Low Risk
+Urban Road,Fine,Poor Road Condition,Night,Truck,Minor,High Risk
+Junction,Fine,Distracted Driving,Day,Truck,Minor,Low Risk
+Urban Road,Rainy,Over-speeding,Night,Bike,Minor,Low Risk
+Highway,Fine,Poor Road Condition,Day,Truck,Minor,Low Risk
+Urban Road,Fine,Over-speeding,Night,Bike,Major,High Risk
+Junction,Fine,Distracted Driving,Day,Car,Major,High Risk
+Urban Road,Fine,Distracted Driving,Day,Truck,Major,High Risk
+Junction,Fine,Signal Violation,Night,Bike,Minor,Low Risk
+Junction,Fine,Distracted Driving,Night,Car,Major,High Risk
+Junction,Cloudy,Over-speeding,Night,Bus,Minor,Low Risk
+Junction,Fine,Signal Violation,Day,Bike,Minor,High Risk
+Urban Road,Fine,Distracted Driving,Day,Bike,Major,Low Risk
+Highway,Cloudy,Poor Road Condition,Day,Car,Minor,Low Risk
+Junction,Cloudy,Signal Violation,Night,Car,Major,Low Risk
+Urban Road,Fine,Distracted Driving,Day,Bike,Fatal,High Risk
+Urban Road,Fine,Signal Violation,Night,Bike,Minor,Low Risk
+Rural Road,Fine,Over-speeding,Day,Truck,Major,High Risk
+Junction,Cloudy,Over-speeding,Day,Car,Minor,Low Risk
+Urban Road,Fine,Over-speeding,Day,Car,Minor,Low Risk
+Highway,Fine,Distracted Driving,Day,Bike,Minor,Low Risk
+Highway,Fine,Over-speeding,Day,Bike,Minor,Low Risk
+Highway,Cloudy,Drunk Driving,Day,Car,Major,High Risk
+Urban Road,Fine,Signal Violation,Day,Car,Minor,Low Risk
+Highway,Fine,Poor Road Condition,Day,Car,Fatal,Low Risk
+Highway,Cloudy,Drunk Driving,Day,Bike,Minor,High Risk
+Urban Road,Fine,Over-speeding,Night,Car,Fatal,High Risk
+Urban Road,Fine,Over-speeding,Day,Car,Major,Low Risk
+Junction,Fine,Poor Road Condition,Day,Car,Minor,High Risk
+Rural Road,Fine,Distracted Driving,Day,Car,Minor,Low Risk
+Highway,Fine,Over-speeding,Day,Truck,Major,High Risk
+Urban Road,Foggy,Signal Violation,Night,Car,Minor,Low Risk
+Rural Road,Rainy,Drunk Driving,Day,Car,Fatal,High Risk
+Urban Road,Fine,Signal Violation,Day,Truck,Major,Low Risk
+Highway,Rainy,Over-speeding,Night,Bus,Fatal,High Risk
+Highway,Cloudy,Poor Road Condition,Day,Truck,Minor,Low Risk
+Urban Road,Cloudy,Poor Road Condition,Night,Car,Major,Low Risk
+Urban Road,Rainy,Over-speeding,Night,Truck,Major,High Risk
+Junction,Fine,Over-speeding,Day,Bike,Fatal,High Risk
+Highway,Fine,Poor Road Condition,Night,Truck,Minor,High Risk
+Urban Road,Cloudy,Poor Road Condition,Night,Truck,Minor,Low Risk
+Rural Road,Fine,Over-speeding,Day,Car,Fatal,High Risk
+Urban Road,Cloudy,Poor Road Condition,Day,Bus,Major,Low Risk
+Urban Road,Fine,Distracted Driving,Day,Car,Minor,Low Risk
+Urban Road,Cloudy,Signal Violation,Day,Bus,Minor,Low Risk
+Urban Road,Cloudy,Signal Violation,Day,Bike,Minor,Low Risk
+Urban Road,Fine,Signal Violation,Day,Truck,Major,High Risk
+Urban Road,Cloudy,Distracted Driving,Day,Car,Minor,High Risk
+Highway,Fine,Drunk Driving,Night,Bus,Minor,Low Risk
+Junction,Rainy,Over-speeding,Day,Truck,Major,High Risk
+Highway,Fine,Signal Violation,Day,Car,Minor,Low Risk
+Highway,Fine,Poor Road Condition,Day,Truck,Major,High Risk
+Urban Road,Fine,Over-speeding,Night,Car,Minor,Low Risk
+Highway,Fine,Over-speeding,Day,Truck,Minor,Low Risk
+Highway,Fine,Over-speeding,Day,Truck,Major,High Risk
+Junction,Fine,Poor Road Condition,Day,Car,Minor,High Risk
+Highway,Fine,Signal Violation,Day,Car,Minor,Low Risk
+Highway,Rainy,Over-speeding,Night,Car,Minor,High Risk
+Junction,Fine,Over-speeding,Day,Truck,Minor,Low Risk
+Junction,Rainy,Signal Violation,Day,Bike,Major,Low Risk
+Junction,Rainy,Signal Violation,Day,Truck,Minor,High Risk
+Rural Road,Rainy,Distracted Driving,Night,Truck,Minor,Low Risk
+Highway,Foggy,Over-speeding,Night,Bus,Minor,High Risk
+Junction,Cloudy,Distracted Driving,Night,Bike,Minor,Low Risk
+Rural Road,Cloudy,Over-speeding,Day,Car,Minor,High Risk
+Junction,Cloudy,Poor Road Condition,Day,Bike,Minor,Low Risk
+Highway,Rainy,Poor Road Condition,Night,Bus,Minor,High Risk
+Highway,Rainy,Drunk Driving,Day,Car,Major,High Risk
+Highway,Fine,Over-speeding,Day,Bike,Fatal,High Risk
+Junction,Fine,Poor Road Condition,Night,Truck,Fatal,High Risk
+Highway,Fine,Distracted Driving,Day,Car,Minor,Low Risk
+Rural Road,Fine,Signal Violation,Day,Car,Minor,Low Risk
+Highway,Cloudy,Poor Road Condition,Night,Truck,Minor,Low Risk
+Highway,Fine,Distracted Driving,Day,Truck,Minor,Low Risk
+Highway,Cloudy,Signal Violation,Day,Car,Minor,Low Risk
+Highway,Cloudy,Distracted Driving,Day,Car,Major,High Risk
+Urban Road,Fine,Signal Violation,Day,Car,Major,Low Risk
+Urban Road,Rainy,Drunk Driving,Day,Car,Major,Low Risk
+Rural Road,Rainy,Poor Road Condition,Day,Car,Fatal,High Risk
+Urban Road,Fine,Signal Violation,Day,Bike,Minor,High Risk
+Urban Road,Fine,Signal Violation,Day,Car,Minor,Low Risk
+Highway,Fine,Poor Road Condition,Night,Car,Major,High Risk
+Urban Road,Cloudy,Drunk Driving,Day,Bike,Minor,High Risk
+Highway,Cloudy,Poor Road Condition,Night,Car,Major,Low Risk
+Highway,Fine,Poor Road Condition,Night,Truck,Minor,Low Risk
+Urban Road,Rainy,Poor Road Condition,Day,Bus,Major,High Risk
+Junction,Fine,Poor Road Condition,Day,Car,Minor,Low Risk
+Junction,Foggy,Signal Violation,Day,Bike,Major,Low Risk
+Rural Road,Fine,Over-speeding,Day,Car,Minor,Low Risk
+Highway,Rainy,Drunk Driving,Day,Car,Minor,Low Risk
+Urban Road,Fine,Over-speeding,Day,Truck,Major,Low Risk
+Urban Road,Cloudy,Over-speeding,Night,Bike,Minor,Low Risk
+Highway,Fine,Signal Violation,Day,Car,Minor,Low Risk
+Rural Road,Fine,Drunk Driving,Night,Truck,Major,High Risk
+Highway,Rainy,Over-speeding,Day,Truck,Fatal,High Risk
+Junction,Foggy,Over-speeding,Day,Bike,Fatal,High Risk
+Junction,Fine,Over-speeding,Day,Car,Fatal,High Risk
+Highway,Rainy,Distracted Driving,Day,Bike,Minor,High Risk
+Junction,Rainy,Over-speeding,Night,Car,Major,High Risk
+Urban Road,Fine,Signal Violation,Night,Car,Minor,Low Risk
+Highway,Cloudy,Signal Violation,Day,Car,Minor,Low Risk
+Urban Road,Rainy,Over-speeding,Day,Bike,Fatal,High Risk
+Highway,Rainy,Over-speeding,Night,Bike,Minor,High Risk
+Urban Road,Fine,Drunk Driving,Day,Car,Major,High Risk
+Urban Road,Fine,Poor Road Condition,Day,Car,Minor,Low Risk
+Urban Road,Fine,Poor Road Condition,Day,Car,Minor,Low Risk
+Highway,Fine,Distracted Driving,Day,Bike,Minor,High Risk
+Junction,Fine,Signal Violation,Day,Car,Major,Low Risk
+Urban Road,Rainy,Over-speeding,Day,Bike,Minor,Low Risk
+Highway,Fine,Signal Violation,Day,Car,Minor,High Risk
+Highway,Fine,Poor Road Condition,Day,Truck,Fatal,High Risk
+Highway,Cloudy,Poor Road Condition,Day,Car,Minor,Low Risk
+Rural Road,Fine,Poor Road Condition,Day,Car,Minor,Low Risk
+Junction,Cloudy,Poor Road Condition,Day,Truck,Major,High Risk
+Highway,Cloudy,Over-speeding,Day,Bike,Minor,Low Risk
+Highway,Fine,Drunk Driving,Day,Bike,Major,Low Risk
+Highway,Cloudy,Over-speeding,Day,Car,Major,High Risk
+Urban Road,Rainy,Poor Road Condition,Day,Bike,Minor,Low Risk
+Junction,Rainy,Poor Road Condition,Day,Bike,Major,High Risk
+Urban Road,Fine,Signal Violation,Day,Bus,Major,High Risk
+Highway,Cloudy,Signal Violation,Night,Car,Minor,Low Risk
+Rural Road,Fine,Over-speeding,Day,Car,Major,High Risk
+Urban Road,Fine,Signal Violation,Day,Car,Minor,Low Risk
+Highway,Fine,Distracted Driving,Day,Car,Minor,Low Risk
+Highway,Rainy,Over-speeding,Day,Bus,Minor,High Risk
+Highway,Fine,Distracted Driving,Day,Car,Minor,Low Risk
+Highway,Foggy,Over-speeding,Day,Truck,Minor,Low Risk
+Junction,Rainy,Over-speeding,Day,Car,Minor,Low Risk
+Highway,Rainy,Over-speeding,Night,Car,Fatal,High Risk
+Urban Road,Fine,Distracted Driving,Night,Truck,Major,Low Risk
+Junction,Rainy,Signal Violation,Day,Bike,Minor,High Risk
+Rural Road,Cloudy,Distracted Driving,Day,Bus,Major,High Risk
+Urban Road,Fine,Drunk Driving,Day,Truck,Minor,Low Risk
+Rural Road,Cloudy,Poor Road Condition,Day,Bus,Minor,Low Risk
+Highway,Fine,Poor Road Condition,Night,Car,Major,Low Risk
+Urban Road,Cloudy,Distracted Driving,Day,Bike,Minor,Low Risk
+Urban Road,Cloudy,Poor Road Condition,Night,Bike,Minor,Low Risk
+Highway,Fine,Distracted Driving,Day,Bike,Major,High Risk
+Rural Road,Fine,Signal Violation,Night,Bike,Minor,High Risk
+Urban Road,Fine,Poor Road Condition,Day,Car,Major,Low Risk
+Urban Road,Fine,Poor Road Condition,Day,Truck,Fatal,High Risk
+Urban Road,Cloudy,Poor Road Condition,Day,Car,Major,Low Risk
+Highway,Rainy,Signal Violation,Day,Bus,Minor,Low Risk
+Junction,Fine,Over-speeding,Day,Truck,Major,Low Risk
+Rural Road,Rainy,Poor Road Condition,Night,Bike,Major,Low Risk
+Rural Road,Fine,Over-speeding,Day,Car,Major,High Risk
+Junction,Fine,Distracted Driving,Day,Bike,Major,High Risk
+Urban Road,Fine,Over-speeding,Day,Car,Minor,Low Risk
+Urban Road,Fine,Distracted Driving,Day,Truck,Minor,Low Risk
+Highway,Fine,Distracted Driving,Day,Bike,Minor,High Risk
+Highway,Fine,Drunk Driving,Day,Truck,Fatal,High Risk
+Urban Road,Cloudy,Over-speeding,Day,Car,Minor,Low Risk
+Urban Road,Cloudy,Poor Road Condition,Day,Bus,Minor,Low Risk
+Junction,Fine,Signal Violation,Night,Car,Minor,Low Risk
+Highway,Cloudy,Over-speeding,Day,Bus,Fatal,High Risk
+Junction,Fine,Over-speeding,Day,Truck,Minor,Low Risk
+Highway,Rainy,Poor Road Condition,Night,Truck,Fatal,High Risk
+Urban Road,Fine,Distracted Driving,Day,Car,Fatal,High Risk
+Junction,Rainy,Over-speeding,Day,Car,Major,High Risk
+Highway,Rainy,Distracted Driving,Day,Bike,Minor,Low Risk
+Urban Road,Fine,Signal Violation,Day,Truck,Minor,Low Risk
+Urban Road,Fine,Drunk Driving,Day,Car,Minor,Low Risk
+Junction,Foggy,Distracted Driving,Night,Car,Major,Low Risk
+Urban Road,Foggy,Drunk Driving,Night,Bike,Minor,High Risk
+Highway,Rainy,Distracted Driving,Night,Car,Fatal,High Risk
+Junction,Fine,Poor Road Condition,Day,Car,Major,Low Risk
+Highway,Fine,Poor Road Condition,Night,Truck,Fatal,Low Risk
+Junction,Rainy,Drunk Driving,Day,Car,Minor,Low Risk
+Junction,Fine,Poor Road Condition,Day,Bike,Minor,Low Risk
+Junction,Rainy,Drunk Driving,Day,Bike,Major,High Risk
+Junction,Fine,Over-speeding,Day,Truck,Fatal,High Risk
+Highway,Foggy,Signal Violation,Day,Car,Major,High Risk
+Highway,Rainy,Signal Violation,Night,Car,Minor,High Risk
+Rural Road,Fine,Over-speeding,Day,Bike,Major,High Risk
+Junction,Rainy,Signal Violation,Day,Bike,Minor,Low Risk
+Urban Road,Fine,Over-speeding,Night,Truck,Major,High Risk
+Junction,Fine,Distracted Driving,Day,Truck,Minor,Low Risk
+Highway,Rainy,Distracted Driving,Day,Bus,Major,Low Risk
+Urban Road,Fine,Drunk Driving,Day,Bike,Major,High Risk
+Highway,Fine,Signal Violation,Day,Car,Minor,Low Risk
+Rural Road,Fine,Poor Road Condition,Day,Truck,Minor,Low Risk
+Junction,Fine,Poor Road Condition,Day,Bike,Minor,Low Risk
+Junction,Cloudy,Distracted Driving,Day,Truck,Minor,Low Risk
+Urban Road,Rainy,Over-speeding,Day,Car,Minor,Low Risk
+Highway,Fine,Poor Road Condition,Day,Car,Minor,Low Risk
+Junction,Fine,Over-speeding,Day,Truck,Minor,High Risk
+Urban Road,Fine,Distracted Driving,Day,Bike,Minor,High Risk
+Highway,Cloudy,Distracted Driving,Day,Car,Minor,Low Risk
+Highway,Fine,Distracted Driving,Night,Truck,Fatal,High Risk
+Urban Road,Foggy,Signal Violation,Day,Bike,Major,High Risk
+Junction,Fine,Distracted Driving,Day,Car,Minor,High Risk
+Rural Road,Rainy,Distracted Driving,Day,Car,Minor,Low Risk
+Highway,Foggy,Distracted Driving,Day,Bike,Major,High Risk
+Urban Road,Cloudy,Poor Road Condition,Day,Bike,Minor,Low Risk
+Junction,Fine,Poor Road Condition,Night,Car,Minor,Low Risk
+Urban Road,Rainy,Over-speeding,Day,Car,Fatal,High Risk
+Highway,Cloudy,Distracted Driving,Day,Bike,Minor,Low Risk
+Highway,Fine,Poor Road Condition,Day,Car,Minor,Low Risk
+Urban Road,Fine,Signal Violation,Day,Car,Minor,Low Risk
+Urban Road,Fine,Poor Road Condition,Day,Car,Minor,Low Risk
+Highway,Fine,Poor Road Condition,Night,Truck,Minor,Low Risk
+Junction,Rainy,Over-speeding,Day,Car,Major,High Risk
+Urban Road,Rainy,Over-speeding,Night,Car,Minor,High Risk
+Rural Road,Fine,Over-speeding,Day,Car,Major,High Risk
+Rural Road,Rainy,Distracted Driving,Night,Bike,Major,Low Risk
+Urban Road,Fine,Over-speeding,Day,Truck,Minor,High Risk
+Urban Road,Rainy,Over-speeding,Day,Car,Minor,High Risk
+Highway,Cloudy,Poor Road Condition,Day,Car,Minor,Low Risk
+Urban Road,Fine,Over-speeding,Day,Truck,Minor,Low Risk
+Rural Road,Fine,Distracted Driving,Day,Bus,Minor,Low Risk
+Junction,Fine,Over-speeding,Day,Bus,Major,Low Risk
+Rural Road,Cloudy,Distracted Driving,Day,Bus,Minor,Low Risk
+Urban Road,Cloudy,Distracted Driving,Day,Bike,Minor,High Risk
+Highway,Rainy,Signal Violation,Day,Car,Fatal,High Risk
+Junction,Fine,Signal Violation,Day,Car,Major,Low Risk
+Highway,Cloudy,Distracted Driving,Day,Truck,Fatal,High Risk
+Urban Road,Cloudy,Distracted Driving,Day,Truck,Minor,Low Risk
+Highway,Fine,Distracted Driving,Day,Car,Minor,Low Risk
+Urban Road,Rainy,Poor Road Condition,Day,Car,Minor,Low Risk
+Junction,Cloudy,Signal Violation,Night,Bike,Major,Low Risk
+Highway,Fine,Distracted Driving,Day,Truck,Major,High Risk
+Junction,Fine,Poor Road Condition,Day,Bus,Minor,Low Risk
+Urban Road,Fine,Over-speeding,Day,Car,Minor,Low Risk
+Junction,Fine,Distracted Driving,Day,Car,Minor,Low Risk
+Urban Road,Fine,Signal Violation,Day,Car,Minor,Low Risk
+Highway,Fine,Over-speeding,Day,Car,Minor,High Risk
+Rural Road,Fine,Poor Road Condition,Day,Bike,Major,Low Risk
+Junction,Foggy,Poor Road Condition,Day,Bike,Minor,Low Risk
+Urban Road,Fine,Poor Road Condition,Day,Bike,Minor,Low Risk
+Junction,Rainy,Signal Violation,Day,Car,Fatal,High Risk
+Rural Road,Fine,Distracted Driving,Day,Car,Minor,Low Risk
+Urban Road,Fine,Poor Road Condition,Night,Car,Minor,Low Risk
+Highway,Fine,Poor Road Condition,Day,Bike,Major,Low Risk
+Highway,Fine,Over-speeding,Day,Car,Major,High Risk
+Highway,Fine,Signal Violation,Day,Bike,Minor,Low Risk
+Highway,Fine,Poor Road Condition,Day,Bus,Minor,Low Risk
+Highway,Fine,Over-speeding,Night,Bike,Major,High Risk
+Urban Road,Fine,Over-speeding,Day,Bike,Minor,Low Risk
+Highway,Fine,Distracted Driving,Day,Truck,Major,High Risk
+Rural Road,Fine,Distracted Driving,Night,Bike,Major,High Risk
+Rural Road,Rainy,Over-speeding,Day,Bike,Minor,Low Risk
+Junction,Rainy,Drunk Driving,Day,Bike,Minor,Low Risk
+Junction,Fine,Drunk Driving,Day,Truck,Minor,Low Risk
+Junction,Fine,Signal Violation,Night,Car,Major,High Risk
+Highway,Fine,Over-speeding,Day,Car,Major,High Risk
+Highway,Foggy,Drunk Driving,Day,Car,Minor,High Risk
+Urban Road,Cloudy,Poor Road Condition,Day,Car,Major,Low Risk
+Junction,Cloudy,Over-speeding,Day,Bike,Minor,Low Risk
+Urban Road,Fine,Over-speeding,Day,Bike,Minor,High Risk
+Highway,Rainy,Poor Road Condition,Day,Car,Major,High Risk
+Highway,Foggy,Signal Violation,Day,Truck,Fatal,High Risk
+Rural Road,Fine,Poor Road Condition,Day,Car,Major,Low Risk
+Urban Road,Cloudy,Over-speeding,Night,Car,Minor,Low Risk
+Urban Road,Fine,Distracted Driving,Night,Bike,Minor,Low Risk
+Urban Road,Fine,Drunk Driving,Day,Car,Minor,Low Risk
+Highway,Rainy,Over-speeding,Night,Truck,Minor,High Risk
+Urban Road,Fine,Over-speeding,Day,Car,Minor,Low Risk
+Highway,Foggy,Distracted Driving,Day,Car,Minor,High Risk
+Highway,Rainy,Signal Violation,Night,Bike,Major,High Risk
+Urban Road,Foggy,Over-speeding,Day,Bus,Minor,Low Risk
+Urban Road,Fine,Over-speeding,Day,Car,Fatal,High Risk
+Junction,Fine,Drunk Driving,Day,Car,Major,High Risk
+Urban Road,Fine,Signal Violation,Night,Bike,Minor,High Risk
+Highway,Fine,Drunk Driving,Day,Bike,Minor,High Risk
+Highway,Cloudy,Poor Road Condition,Day,Truck,Minor,Low Risk
+Junction,Rainy,Distracted Driving,Day,Bike,Major,High Risk
+Highway,Rainy,Over-speeding,Night,Car,Minor,High Risk
+Junction,Fine,Distracted Driving,Night,Bike,Major,High Risk
+Highway,Fine,Distracted Driving,Day,Bus,Major,High Risk
+Rural Road,Fine,Poor Road Condition,Day,Bike,Minor,Low Risk
+Junction,Rainy,Signal Violation,Day,Car,Major,High Risk
+Rural Road,Cloudy,Over-speeding,Night,Bike,Major,High Risk
+Highway,Rainy,Over-speeding,Night,Car,Major,High Risk
+Junction,Fine,Poor Road Condition,Night,Car,Major,High Risk
+Junction,Fine,Signal Violation,Day,Car,Fatal,High Risk
+Junction,Fine,Poor Road Condition,Day,Truck,Minor,Low Risk
+Highway,Foggy,Signal Violation,Day,Bus,Major,High Risk
+Urban Road,Cloudy,Distracted Driving,Day,Bus,Minor,Low Risk
+Highway,Cloudy,Over-speeding,Night,Bike,Major,High Risk
+Junction,Cloudy,Over-speeding,Day,Car,Major,High Risk
+Urban Road,Fine,Poor Road Condition,Day,Car,Minor,Low Risk
+Urban Road,Foggy,Over-speeding,Night,Bike,Fatal,High Risk
+Urban Road,Fine,Poor Road Condition,Day,Car,Fatal,High Risk
+Junction,Cloudy,Distracted Driving,Night,Truck,Major,High Risk
+Urban Road,Fine,Poor Road Condition,Day,Car,Major,High Risk
+Highway,Rainy,Over-speeding,Day,Truck,Major,High Risk
+Urban Road,Rainy,Over-speeding,Day,Car,Minor,High Risk
+Urban Road,Fine,Drunk Driving,Day,Bike,Minor,Low Risk
+Highway,Rainy,Distracted Driving,Day,Car,Minor,Low Risk
+Highway,Fine,Poor Road Condition,Day,Bus,Major,High Risk
+Junction,Fine,Drunk Driving,Day,Car,Fatal,High Risk
+Urban Road,Cloudy,Distracted Driving,Day,Car,Minor,Low Risk
+Junction,Foggy,Signal Violation,Day,Car,Major,Low Risk
+Rural Road,Cloudy,Over-speeding,Day,Car,Minor,Low Risk
+Highway,Rainy,Over-speeding,Day,Car,Major,High Risk
+Highway,Rainy,Over-speeding,Day,Bike,Minor,High Risk
+Highway,Foggy,Distracted Driving,Day,Bike,Major,High Risk
+Highway,Cloudy,Poor Road Condition,Night,Car,Minor,Low Risk
+Highway,Fine,Signal Violation,Day,Car,Minor,Low Risk
+Highway,Rainy,Distracted Driving,Night,Car,Major,High Risk
+Junction,Fine,Over-speeding,Day,Car,Minor,Low Risk
+Rural Road,Rainy,Poor Road Condition,Day,Truck,Major,Low Risk
+Highway,Rainy,Drunk Driving,Day,Truck,Minor,High Risk
+Junction,Cloudy,Distracted Driving,Day,Car,Minor,High Risk
+Rural Road,Cloudy,Drunk Driving,Day,Car,Major,High Risk
+Urban Road,Cloudy,Drunk Driving,Night,Bike,Fatal,High Risk
+Rural Road,Fine,Signal Violation,Night,Car,Major,Low Risk
+Highway,Fine,Signal Violation,Night,Truck,Minor,Low Risk
+Junction,Fine,Signal Violation,Night,Bus,Fatal,High Risk
+Highway,Fine,Poor Road Condition,Day,Car,Minor,Low Risk
+Highway,Rainy,Drunk Driving,Day,Car,Major,High Risk
+Urban Road,Fine,Signal Violation,Day,Car,Minor,Low Risk
+Urban Road,Fine,Over-speeding,Day,Truck,Minor,Low Risk
+Highway,Cloudy,Signal Violation,Night,Bike,Major,High Risk
+Highway,Fine,Over-speeding,Night,Car,Major,High Risk
+Urban Road,Rainy,Distracted Driving,Night,Truck,Major,High Risk
+Urban Road,Fine,Signal Violation,Day,Car,Minor,Low Risk
+Junction,Rainy,Over-speeding,Day,Car,Fatal,High Risk
+Junction,Fine,Distracted Driving,Day,Bike,Fatal,High Risk
+Junction,Foggy,Over-speeding,Night,Bus,Minor,High Risk
+Junction,Fine,Over-speeding,Day,Bike,Major,High Risk

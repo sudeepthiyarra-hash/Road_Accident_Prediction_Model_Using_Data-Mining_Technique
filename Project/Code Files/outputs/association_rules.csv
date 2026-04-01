@@ -1,0 +1,20 @@
+antecedent,consequent,support,confidence
+weather=Fine,light_condition=Day,0.36714285714285716,0.7514619883040936
+risk_label=Low Risk,light_condition=Day,0.39571428571428574,0.7506775067750677
+road_type=Highway,light_condition=Day,0.25285714285714284,0.7405857740585774
+cause=Distracted Driving,light_condition=Day,0.18571428571428572,0.7344632768361582
+cause=Poor Road Condition,light_condition=Day,0.13857142857142857,0.7293233082706767
+cause=Signal Violation,light_condition=Day,0.12714285714285714,0.717741935483871
+vehicle_type=Car,light_condition=Day,0.33714285714285713,0.7129909365558912
+road_type=Junction,light_condition=Day,0.16428571428571428,0.7055214723926381
+vehicle_type=Truck,light_condition=Day,0.13285714285714287,0.7045454545454546
+road_type=Urban Road,light_condition=Day,0.20857142857142857,0.7019230769230769
+cause=Poor Road Condition,risk_label=Low Risk,0.13285714285714287,0.6992481203007519
+vehicle_type=Bike,light_condition=Day,0.1657142857142857,0.6904761904761905
+cause=Over-speeding,light_condition=Day,0.18857142857142858,0.6804123711340206
+weather=Rainy,risk_label=High Risk,0.15285714285714286,0.6729559748427673
+risk_label=High Risk,light_condition=Day,0.3157142857142857,0.6676737160120846
+weather=Rainy,light_condition=Day,0.15142857142857144,0.6666666666666666
+road_type=Rural Road,light_condition=Day,0.08571428571428572,0.6666666666666666
+weather=Cloudy,light_condition=Day,0.13714285714285715,0.6575342465753424
+cause=Signal Violation,risk_label=Low Risk,0.11571428571428571,0.6532258064516129

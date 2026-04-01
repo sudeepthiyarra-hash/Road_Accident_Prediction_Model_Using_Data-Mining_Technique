@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Road Accident Prediction Model - Data Mining Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="project-header">
+            <h1>Road Accident Prediction Model</h1>
+            <p class="subtitle">Using Data Mining Techniques for Traffic Analysis</p>
+            
+        </header>
+        
+        <nav class="analysis-tabs">
+            <button class="tab-button active" data-tab="association">Association Rules</button>
+            <button class="tab-button" data-tab="prediction">Risk Prediction</button>
+            <button class="tab-button" data-tab="clustering">Data Clustering</button>
+            <button class="tab-button" data-tab="visualization">Data Visualization</button>
+        </nav>
+
+        <!-- Association Rules Tab -->
+        <div id="association" class="tab-content active">
+            <h2>Association Rule Mining (Apriori Algorithm)</h2>
+            <p>Discover patterns and relationships in accident data using the Apriori algorithm.</p>
+        <form id="upload-form">
+                <div class="file-input-container">
+                    <input type="file" id="csvFile" accept=".csv" required />
+                </div>
+                <div class="parameters-container">
+                    <div class="parameter">
+                        <label for="min_support">Min Support:</label>
+                        <input type="number" id="min_support" value="0.08" step="0.01" min="0" max="1" />
+                    </div>
+                    <div class="parameter">
+                        <label for="min_confidence">Min Confidence:</label>
+                        <input type="number" id="min_confidence" value="0.65" step="0.01" min="0" max="1" />
+                    </div>
+                </div>
+                <button type="submit">Analyze Association Rules</button>
+            </form>
+            
+            <div id="results">
+                <h3>Association Rules Output</h3>
+                <div class="results-controls">
+                    <button id="export-rules">Export Rules</button>
+                    <button id="filter-high-risk">Show High-Risk Rules Only</button>
+                </div>
+                <table id="rules-table">
+                    <thead>
+                        <tr>
+                            <th>Antecedent</th>
+                            <th>Consequent</th>
+                            <th>Support</th>
+                            <th>Confidence</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Results will be inserted here -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Risk Prediction Tab -->
+        <div id="prediction" class="tab-content">
+            <h2>Accident Risk Prediction (SVM Model)</h2>
+            <p>Predict accident risk based on various factors using Support Vector Machine.</p>
+            
+            <form id="prediction-form">
+                <div class="prediction-inputs">
+                    <div class="input-group">
+                        <label for="pred_road_type">Road Type:</label>
+                        <select id="pred_road_type">
+                            <option value="Highway">Highway</option>
+                            <option value="Urban Road">Urban Road</option>
+                            <option value="Rural Road">Rural Road</option>
+                            <option value="Junction">Junction</option>
+                        </select>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="pred_weather">Weather:</label>
+                        <select id="pred_weather">
+                            <option value="Fine">Fine</option>
+                            <option value="Rainy">Rainy</option>
+                            <option value="Foggy">Foggy</option>
+                            <option value="Cloudy">Cloudy</option>
+                        </select>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="pred_cause">Cause:</label>
+                        <select id="pred_cause">
+                            <option value="Over-speeding">Over-speeding</option>
+                            <option value="Distracted Driving">Distracted Driving</option>
+                            <option value="Poor Road Condition">Poor Road Condition</option>
+                            <option value="Signal Violation">Signal Violation</option>
+                        </select>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="pred_light">Light Condition:</label>
+                        <select id="pred_light">
+                            <option value="Day">Day</option>
+                            <option value="Night">Night</option>
+                        </select>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="pred_vehicle">Vehicle Type:</label>
+                        <select id="pred_vehicle">
+                            <option value="Car">Car</option>
+                            <option value="Bike">Bike</option>
+                            <option value="Truck">Truck</option>
+                            <option value="Bus">Bus</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <button type="submit">Predict Risk</button>
+            </form>
+            
+            <div id="prediction-result" class="result-display">
+                <h3>Prediction Result</h3>
+                <div id="risk-output">
+                    <!-- Prediction result will be displayed here -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Clustering Tab -->
+        <div id="clustering" class="tab-content">
+            <h2>Accident Data Clustering</h2>
+            <p>Group similar accidents based on characteristics to identify patterns.</p>
+            
+            <form id="clustering-form">
+                <div class="file-input-container">
+                    <input type="file" id="clusterFile" accept=".csv" required />
+                </div>
+                <div class="parameter">
+                    <label for="n_clusters">Number of Clusters:</label>
+                    <input type="number" id="n_clusters" value="3" min="2" max="10" />
+                </div>
+                <button type="submit">Perform Clustering</button>
+            </form>
+            
+            <div id="clustering-results">
+                <h3>Clustering Analysis</h3>
+                <div id="cluster-output">
+                    <!-- Clustering results will be displayed here -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Visualization Tab -->
+        <div id="visualization" class="tab-content">
+            <h2>Data Visualization & Interpretation</h2>
+            <p>Visual representations of accident patterns and insights.</p>
+            
+            <div class="viz-controls">
+                <button id="load-sample-viz">Load Sample Data Visualizations</button>
+                <button id="upload-data-viz">Upload Custom Data</button>
+            </div>
+            
+            <div class="visualization-container">
+                <div class="viz-section">
+                    <h3>Accident Factors Distribution</h3>
+                    <div id="factor-charts">
+                        <!-- Charts will be inserted here -->
+                    </div>
+                </div>
+                
+                <div class="viz-section">
+                    <h3>Risk Level Analysis</h3>
+                    <div id="risk-charts">
+                        <!-- Risk analysis charts -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="project-footer">
+        <p>&copy; 2025-2026 | Data Science & Machine Learning Project | Sri Venkateswara Engineering College</p>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>

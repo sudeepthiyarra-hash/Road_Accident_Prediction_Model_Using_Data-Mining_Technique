@@ -1,0 +1,4 @@
+antecedent,consequent,support,confidence
+cause=Poor Road Condition,risk_label=Low Risk,0.13285714285714287,0.6992481203007519
+weather=Rainy,risk_label=High Risk,0.15285714285714286,0.6729559748427673
+cause=Signal Violation,risk_label=Low Risk,0.11571428571428571,0.6532258064516129
